@@ -9,7 +9,7 @@ Users can create, edit, view, copy, and delete text pastes easily.
 
 ## 🚀 Live Demo
 
-🔗 https://bholushubhankaranokha.github.io/Paste-App
+🔗 https://paste-app-chi-black.vercel.app/
 
 ## 🚀 Features
 
