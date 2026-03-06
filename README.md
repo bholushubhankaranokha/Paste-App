@@ -1,16 +1,58 @@
-# React + Vite
+# 📝 Paste App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and fast **Paste Management Web App** built using **React, Redux Toolkit, and Tailwind CSS**.
+Users can create, edit, view, copy, and delete text pastes easily.
 
-Currently, two official plugins are available:
+## 👨‍💻 Author
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Bholu Shubhankar Anokha**
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://bholushubhankaranokha.github.io/Paste-App
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* ✍️ Create new pastes
+* 📄 View saved pastes
+* ✏️ Edit existing pastes
+* 🗑️ Delete pastes
+* 📋 Copy paste content with one click
+* 🔍 Search pastes
+* 📅 Shows creation date
+* 💾 Data stored using **Redux Toolkit**
+
+
+
+## 🛠️ Tech Stack
+
+* **React.js**
+* **Redux Toolkit**
+* **Tailwind CSS**
+* **Vite**
+* **Lucide React Icons**
+* **React Hot Toast**
+
+
+
+## 📂 Project Structure
+
+```
+src
+│
+├── components
+│   ├── Navbar.jsx
+│   ├── Footer.jsx
+│   ├── Home.jsx
+│   ├── Paste.jsx
+│   ├── ViewPaste.jsx
+│
+├── redux
+│   └── pasteSlice.js
+│   └── store.js
+│
+├── App.jsx
+└── main.jsx
+```
+
+
