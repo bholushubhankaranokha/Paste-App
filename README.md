@@ -6,6 +6,7 @@ Users can create, edit, view, copy, and delete text pastes easily.
 ## 👨‍💻 Author
 
 **Bholu Shubhankar Anokha**
+
 🔗 **LinkedIn** – [Bholu Shubhankar Anokha](https://www.linkedin.com/in/bholushubhankaranokha/)
 
 ## 🚀 Live Demo
